@@ -1,0 +1,86 @@
+Sarah Levesque
+COSC 76
+
+In these results, I make the same two moves as white: e2e4 and b2b4.
+Minimax AI and AlphaBetaAI both make the same moves in response at the 
+same depth (in this case 3), but AlphaBetaAI explores significantly less nodes.
+----------------------------------------------------------------
+
+Minimax AI
+
+White move: e2e4
+
+Black to move
+
+Minimax move:  a7a5
+Nodes visited:  13780
+r n b q k b n r
+p p p p p . p p
+. . . . . . . .
+. . . . . p . .
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B Q K B N R
+----------------
+a b c d e f g h
+
+
+White move: b2b4
+
+
+Black to move
+
+Minimax move:  a7a5
+Nodes visited:  29232
+r n b q k b . r
+p p p p p . p p
+. . . . . n . .
+. . . . . p . .
+. P . . P . . .
+. . . . . . . .
+P . P P . P P P
+R N B Q K B N R
+----------------
+a b c d e f g h
+
+
+----------------------------------------------------------------
+
+Alpha Beta AI
+
+White move: e2e4
+
+Black to move
+
+AlphaBeta move:  a7a5
+Nodes visited:  1924
+
+r n b q k b n r
+p p p p p . p p
+. . . . . . . .
+. . . . . p . .
+. . . . P . . .
+. . . . . . . .
+P P P P . P P P
+R N B Q K B N R
+----------------
+a b c d e f g h
+
+
+White move: b2b4
+
+Black to move
+
+AlphaBeta move:  a7a5
+Nodes visited:  3149
+r n b q k b . r
+p p p p p . p p
+. . . . . n . .
+. . . . . p . .
+. P . . P . . .
+. . . . . . . .
+P . P P . P P P
+R N B Q K B N R
+----------------
+a b c d e f g h
